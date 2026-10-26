@@ -20,6 +20,8 @@ e = None
 
 ### Completa aquí
 
+hola
+
 print("--------------")
 
 print("\nExercici 3: Conversió de tipus")
