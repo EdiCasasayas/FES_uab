@@ -5,6 +5,13 @@
 # Exercici 1: Crear un diccionari
 # Crea un diccionari anomenat estudiant amb les claus "nom", "edat" i "assignatures"
 # (aquesta última, una llista amb tres assignatures). Imprimeix-lo.
+print("\nExercici 1:")
+estudiant = {
+  "nom": "Anna",
+  "edat": 19,
+  "assignatures": ["FES", "Matemàtiques", "Física"]
+}
+print(estudiant)
 
 # Exercici 2: Accedir i modificar
 # Imprimeix la segona assignatura de l'estudiant i canvia'n l'edat a un valor nou.
